@@ -35,7 +35,7 @@ Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
 ```
-Login registration
+Login registration 1
 
 index.html
 
@@ -145,7 +145,7 @@ style.css
 
 ```
 ```
-Login registration
+Login registration 2
 
 index.html
 
@@ -428,7 +428,7 @@ style.css
 }
 ```
 ```
-Login registration
+Login registration 3
 
 index.html
 
